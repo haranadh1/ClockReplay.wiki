@@ -24,7 +24,7 @@ scalable linearly up to 6-8 producer/consumer threads
 increasing in the memory buffer size should obviously result in performance. 
 A picture is worth a thousand Messages
 
-
+![Ether](https://github.com/haranadh1/ClockReplay/blob/master/images/Screen%20Shot%202018-10-24%20at%203.48.00%20PM.png)
 
 Ether sub-components
 we can divide the Ether module into three sub-components.
